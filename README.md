@@ -21,6 +21,7 @@ One table, `cases`, with 420 fictional cases from April to September 2026.
 |Complication |	A complication type, or the text `None` |
 |Outcome |	Ward, Day case home, HDU or ICU |
 |AgeGroup |	0-17, 18-39, 40-64 or 65+ |
+
 The data is in `data/Anaesthesia_FakeData_ISO.csv`. Dates use `YYYY-MM-DD` because SQLite sorts and filters dates correctly only in that format.
 
 ## Files
