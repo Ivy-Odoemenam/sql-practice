@@ -1,0 +1,421 @@
+CaseID,Date,Specialty,Urgency,ASA,AnaesthesiaType,AnaesthetistID,DurationMin,Complication,Outcome,AgeGroup
+A0001,2026-04-01,Orthopaedics,Elective,4,General,ANA-05,115,None,ICU,40-64
+A0002,2026-04-02,Orthopaedics,Elective,3,General,ANA-04,112,None,Ward,65+
+A0003,2026-04-02,Plastic Surgery,Elective,1,General,ANA-06,153,None,Ward,40-64
+A0004,2026-04-03,General Surgery,Elective,2,General,ANA-03,140,Difficult airway,Ward,40-64
+A0005,2026-04-03,General Surgery,Elective,3,Spinal,ANA-06,84,None,Ward,65+
+A0006,2026-04-03,General Surgery,Urgent,2,Local,ANA-04,104,Hypotension,Ward,18-39
+A0007,2026-04-03,ENT,Elective,1,General,ANA-06,51,None,Ward,18-39
+A0008,2026-04-04,Orthopaedics,Emergency,2,General,ANA-01,113,None,Ward,40-64
+A0009,2026-04-06,Obstetrics (Caesarean),Elective,1,Epidural,ANA-07,48,None,Ward,18-39
+A0010,2026-04-07,ENT,Emergency,3,General,ANA-01,68,None,HDU,18-39
+A0011,2026-04-07,Obstetrics (Caesarean),Elective,1,General,ANA-06,41,None,Ward,18-39
+A0012,2026-04-07,Ophthalmology,Elective,2,Regional block,ANA-04,23,None,Day case home,40-64
+A0013,2026-04-08,Orthopaedics,Emergency,2,Spinal,ANA-06,103,None,Ward,18-39
+A0014,2026-04-08,General Surgery,Urgent,2,General,ANA-03,93,None,Ward,18-39
+A0015,2026-04-09,General Surgery,Elective,3,General,ANA-01,79,None,Ward,65+
+A0016,2026-04-09,Orthopaedics,Elective,2,Spinal,ANA-02,129,None,Ward,40-64
+A0017,2026-04-09,Obstetrics (Caesarean),Elective,2,Spinal,ANA-07,51,None,Ward,18-39
+A0018,2026-04-09,General Surgery,Emergency,3,Local,ANA-02,97,None,Ward,40-64
+A0019,2026-04-10,Orthopaedics,Elective,3,Spinal,ANA-01,161,None,Ward,40-64
+A0020,2026-04-10,Gynaecology,Elective,2,General,ANA-01,89,None,Ward,65+
+A0021,2026-04-11,ENT,Urgent,1,General,ANA-02,66,None,Ward,0-17
+A0022,2026-04-13,General Surgery,Elective,1,Spinal,ANA-06,82,Nausea or vomiting,Ward,40-64
+A0023,2026-04-13,Urology,Elective,2,Spinal,ANA-06,57,None,Day case home,40-64
+A0024,2026-04-14,Plastic Surgery,Elective,3,General,ANA-01,206,None,Ward,18-39
+A0025,2026-04-14,ENT,Elective,2,General,ANA-02,48,None,Day case home,40-64
+A0026,2026-04-16,Ophthalmology,Urgent,4,Sedation,ANA-05,45,None,ICU,65+
+A0027,2026-04-16,Urology,Emergency,3,Spinal,ANA-05,72,None,Ward,65+
+A0028,2026-04-16,Urology,Elective,3,General,ANA-06,90,None,Ward,40-64
+A0029,2026-04-17,Gynaecology,Emergency,3,General,ANA-06,99,None,Ward,65+
+A0030,2026-04-17,Gynaecology,Elective,3,General,ANA-02,65,None,Ward,40-64
+A0031,2026-04-20,Plastic Surgery,Urgent,2,General,ANA-01,119,None,Ward,40-64
+A0032,2026-04-20,ENT,Elective,1,General,ANA-02,47,None,Day case home,0-17
+A0033,2026-04-21,Orthopaedics,Elective,1,Spinal,ANA-03,120,None,Ward,40-64
+A0034,2026-04-21,Orthopaedics,Urgent,3,General,ANA-08,113,Hypotension,Ward,18-39
+A0035,2026-04-21,Orthopaedics,Elective,3,Sedation,ANA-05,130,None,Ward,65+
+A0036,2026-04-21,Urology,Elective,1,General,ANA-08,112,Other,Ward,40-64
+A0037,2026-04-21,ENT,Elective,1,General,ANA-01,47,None,Ward,18-39
+A0038,2026-04-21,Orthopaedics,Elective,3,General,ANA-02,111,None,Ward,65+
+A0039,2026-04-21,Obstetrics (Caesarean),Elective,3,Spinal,ANA-05,46,None,Ward,18-39
+A0040,2026-04-22,Ophthalmology,Emergency,5,Sedation,ANA-03,64,None,Ward,65+
+A0041,2026-04-22,General Surgery,Elective,2,General,ANA-05,99,None,Ward,65+
+A0042,2026-04-22,Orthopaedics,Elective,2,Spinal,ANA-07,96,None,Ward,40-64
+A0043,2026-04-23,Urology,Urgent,2,General,ANA-01,73,None,Ward,65+
+A0044,2026-04-23,Plastic Surgery,Elective,2,General,ANA-08,110,None,Ward,18-39
+A0045,2026-04-23,Orthopaedics,Urgent,4,General,ANA-06,152,Delayed recovery,Ward,40-64
+A0046,2026-04-23,General Surgery,Emergency,4,General,ANA-06,112,None,Ward,65+
+A0047,2026-04-24,Obstetrics (Caesarean),Elective,2,Spinal,ANA-03,36,None,Ward,18-39
+A0048,2026-04-24,General Surgery,Elective,1,General,ANA-02,161,None,Ward,18-39
+A0049,2026-04-25,General Surgery,Urgent,3,General,ANA-05,118,None,Ward,40-64
+A0050,2026-04-26,General Surgery,Urgent,3,General,ANA-03,94,None,Ward,40-64
+A0051,2026-04-27,Obstetrics (Caesarean),Elective,1,Epidural,ANA-02,52,None,Ward,18-39
+A0052,2026-04-27,ENT,Elective,1,General,ANA-03,53,None,Ward,18-39
+A0053,2026-04-27,Plastic Surgery,Elective,1,General,ANA-06,114,None,Ward,18-39
+A0054,2026-04-28,Gynaecology,Elective,2,General,ANA-05,76,None,Ward,18-39
+A0055,2026-04-28,Urology,Elective,2,Spinal,ANA-06,37,Nausea or vomiting,Ward,40-64
+A0056,2026-04-28,ENT,Urgent,3,Regional block,ANA-05,55,Hypotension,HDU,40-64
+A0057,2026-04-28,General Surgery,Emergency,2,General,ANA-07,120,None,Ward,18-39
+A0058,2026-04-29,Orthopaedics,Elective,3,Spinal,ANA-04,131,None,Ward,18-39
+A0059,2026-04-29,Ophthalmology,Urgent,1,Local,ANA-06,30,None,Ward,0-17
+A0060,2026-04-29,General Surgery,Elective,2,General,ANA-03,73,None,Ward,40-64
+A0061,2026-04-29,Gynaecology,Elective,2,Sedation,ANA-02,72,None,Ward,18-39
+A0062,2026-04-29,Gynaecology,Emergency,5,General,ANA-05,117,None,ICU,65+
+A0063,2026-04-30,Gynaecology,Elective,1,Local,ANA-02,55,None,Ward,65+
+A0064,2026-04-30,General Surgery,Urgent,4,General,ANA-02,119,None,ICU,65+
+A0065,2026-04-30,Gynaecology,Emergency,2,Regional block,ANA-04,122,None,Ward,40-64
+A0066,2026-05-01,Orthopaedics,Elective,4,Spinal,ANA-04,94,None,Ward,65+
+A0067,2026-05-01,Gynaecology,Elective,3,Spinal,ANA-08,93,None,Ward,65+
+A0068,2026-05-01,ENT,Elective,1,General,ANA-05,52,None,Day case home,0-17
+A0069,2026-05-02,Orthopaedics,Urgent,2,Spinal,ANA-03,128,None,Ward,65+
+A0070,2026-05-02,Orthopaedics,Emergency,2,Regional block,ANA-03,120,None,Ward,18-39
+A0071,2026-05-03,Ophthalmology,Emergency,1,Sedation,ANA-01,44,None,Ward,0-17
+A0072,2026-05-03,Orthopaedics,Urgent,5,Spinal,ANA-06,121,None,ICU,65+
+A0073,2026-05-03,General Surgery,Urgent,2,Regional block,ANA-03,126,None,Ward,18-39
+A0074,2026-05-03,Orthopaedics,Urgent,2,Spinal,ANA-01,91,None,Ward,18-39
+A0075,2026-05-04,Obstetrics (Caesarean),Emergency,1,General,ANA-01,55,None,Ward,18-39
+A0076,2026-05-04,Urology,Elective,4,Spinal,ANA-05,78,None,ICU,65+
+A0077,2026-05-04,Obstetrics (Caesarean),Urgent,1,Spinal,ANA-05,81,Nausea or vomiting,Ward,18-39
+A0078,2026-05-04,Urology,Elective,3,General,ANA-08,72,None,Ward,40-64
+A0079,2026-05-05,General Surgery,Elective,4,Local,ANA-05,66,None,ICU,65+
+A0080,2026-05-05,Orthopaedics,Elective,3,Spinal,ANA-01,83,None,Ward,65+
+A0081,2026-05-06,Gynaecology,Elective,3,General,ANA-07,129,None,Ward,40-64
+A0082,2026-05-06,Ophthalmology,Elective,3,Local,ANA-04,32,None,Ward,40-64
+A0083,2026-05-06,ENT,Urgent,2,Spinal,ANA-05,59,None,Ward,40-64
+A0084,2026-05-07,ENT,Elective,4,General,ANA-04,53,None,Ward,65+
+A0085,2026-05-08,General Surgery,Urgent,2,General,ANA-07,79,None,Ward,40-64
+A0086,2026-05-08,Urology,Elective,1,General,ANA-07,70,Delayed recovery,Day case home,40-64
+A0087,2026-05-08,General Surgery,Elective,3,General,ANA-01,99,None,Ward,40-64
+A0088,2026-05-08,Orthopaedics,Urgent,2,Regional block,ANA-05,116,None,Ward,65+
+A0089,2026-05-10,Obstetrics (Caesarean),Urgent,3,Spinal,ANA-01,65,None,HDU,40-64
+A0090,2026-05-10,General Surgery,Emergency,2,General,ANA-03,138,None,Ward,40-64
+A0091,2026-05-11,Gynaecology,Elective,3,Regional block,ANA-07,119,None,Ward,40-64
+A0092,2026-05-11,General Surgery,Elective,4,General,ANA-07,98,None,ICU,40-64
+A0093,2026-05-12,Orthopaedics,Urgent,1,General,ANA-04,105,None,Ward,18-39
+A0094,2026-05-12,Obstetrics (Caesarean),Elective,1,Spinal,ANA-08,49,None,Ward,18-39
+A0095,2026-05-12,Gynaecology,Emergency,4,Sedation,ANA-06,114,None,ICU,40-64
+A0096,2026-05-12,General Surgery,Emergency,1,General,ANA-04,72,Delayed recovery,Ward,40-64
+A0097,2026-05-13,Obstetrics (Caesarean),Elective,2,Spinal,ANA-04,43,None,Ward,18-39
+A0098,2026-05-13,General Surgery,Elective,1,Sedation,ANA-08,139,None,Ward,18-39
+A0099,2026-05-14,Obstetrics (Caesarean),Emergency,1,Spinal,ANA-04,64,None,Ward,18-39
+A0100,2026-05-14,Orthopaedics,Elective,1,General,ANA-05,82,None,Ward,18-39
+A0101,2026-05-14,ENT,Emergency,5,Regional block,ANA-06,85,Delayed recovery,Ward,40-64
+A0102,2026-05-14,Obstetrics (Caesarean),Elective,1,General,ANA-04,62,None,Ward,18-39
+A0103,2026-05-14,Obstetrics (Caesarean),Elective,1,Spinal,ANA-05,44,None,Ward,18-39
+A0104,2026-05-15,Gynaecology,Elective,1,Spinal,ANA-07,62,None,Ward,18-39
+A0105,2026-05-15,General Surgery,Emergency,3,General,ANA-04,93,Nausea or vomiting,HDU,40-64
+A0106,2026-05-16,General Surgery,Urgent,3,Sedation,ANA-03,96,None,Ward,40-64
+A0107,2026-05-18,Orthopaedics,Elective,3,Regional block,ANA-04,97,None,Ward,40-64
+A0108,2026-05-18,Orthopaedics,Urgent,3,Spinal,ANA-03,200,None,HDU,0-17
+A0109,2026-05-18,ENT,Elective,2,Spinal,ANA-01,68,None,Ward,40-64
+A0110,2026-05-18,General Surgery,Emergency,4,General,ANA-03,119,None,Ward,65+
+A0111,2026-05-18,Orthopaedics,Elective,4,General,ANA-03,100,None,Ward,40-64
+A0112,2026-05-18,Obstetrics (Caesarean),Elective,2,General,ANA-03,51,None,Ward,18-39
+A0113,2026-05-19,Plastic Surgery,Elective,3,General,ANA-01,158,None,Ward,65+
+A0114,2026-05-19,Gynaecology,Elective,3,General,ANA-01,85,None,Ward,40-64
+A0115,2026-05-19,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-03,97,None,Ward,18-39
+A0116,2026-05-20,Gynaecology,Emergency,3,General,ANA-05,128,None,Ward,40-64
+A0117,2026-05-20,General Surgery,Elective,3,General,ANA-05,123,None,Ward,65+
+A0118,2026-05-20,General Surgery,Elective,1,General,ANA-06,106,None,Ward,0-17
+A0119,2026-05-21,Urology,Emergency,3,General,ANA-02,97,Nausea or vomiting,Ward,65+
+A0120,2026-05-21,Plastic Surgery,Elective,4,General,ANA-08,166,None,ICU,18-39
+A0121,2026-05-21,Orthopaedics,Elective,3,Regional block,ANA-08,147,None,Ward,65+
+A0122,2026-05-22,Plastic Surgery,Elective,2,General,ANA-07,83,None,Ward,18-39
+A0123,2026-05-22,Urology,Emergency,2,General,ANA-06,130,None,Ward,40-64
+A0124,2026-05-22,Gynaecology,Elective,1,Spinal,ANA-03,86,None,Ward,18-39
+A0125,2026-05-22,Urology,Elective,3,General,ANA-05,87,None,Ward,40-64
+A0126,2026-05-23,General Surgery,Emergency,4,General,ANA-07,114,None,Ward,40-64
+A0127,2026-05-24,Gynaecology,Urgent,4,General,ANA-01,86,None,Ward,40-64
+A0128,2026-05-25,General Surgery,Elective,3,General,ANA-04,76,Hypotension,Ward,65+
+A0129,2026-05-25,Orthopaedics,Elective,2,Spinal,ANA-01,166,None,Ward,40-64
+A0130,2026-05-26,Obstetrics (Caesarean),Elective,2,General,ANA-03,52,None,Ward,18-39
+A0131,2026-05-26,Orthopaedics,Elective,1,Spinal,ANA-05,184,None,Ward,18-39
+A0132,2026-05-26,Obstetrics (Caesarean),Emergency,4,General,ANA-07,103,Other,ICU,40-64
+A0133,2026-05-26,General Surgery,Elective,2,General,ANA-07,108,None,Ward,40-64
+A0134,2026-05-28,Obstetrics (Caesarean),Elective,2,Spinal,ANA-02,40,None,Ward,18-39
+A0135,2026-05-28,Urology,Elective,3,Spinal,ANA-08,87,None,Ward,40-64
+A0136,2026-05-28,ENT,Elective,2,Spinal,ANA-07,46,None,Day case home,40-64
+A0137,2026-05-28,Urology,Elective,2,Spinal,ANA-08,108,None,Day case home,40-64
+A0138,2026-05-28,Obstetrics (Caesarean),Urgent,4,Spinal,ANA-08,57,Hypotension,Ward,18-39
+A0139,2026-05-29,Obstetrics (Caesarean),Elective,2,Epidural,ANA-04,59,None,Ward,18-39
+A0140,2026-05-29,Orthopaedics,Elective,2,General,ANA-01,159,None,Ward,40-64
+A0141,2026-05-29,Plastic Surgery,Emergency,1,General,ANA-07,114,None,Ward,0-17
+A0142,2026-05-29,General Surgery,Elective,4,General,ANA-02,177,None,ICU,65+
+A0143,2026-05-30,Obstetrics (Caesarean),Urgent,1,Epidural,ANA-05,64,None,Ward,18-39
+A0144,2026-05-31,ENT,Emergency,1,General,ANA-02,71,None,Ward,0-17
+A0145,2026-06-01,Orthopaedics,Emergency,3,General,ANA-07,144,Nausea or vomiting,Ward,65+
+A0146,2026-06-01,Obstetrics (Caesarean),Elective,1,Spinal,ANA-04,52,None,Ward,18-39
+A0147,2026-06-01,General Surgery,Urgent,3,General,ANA-07,112,None,Ward,65+
+A0148,2026-06-01,Orthopaedics,Elective,2,General,ANA-02,133,Nausea or vomiting,Ward,65+
+A0149,2026-06-02,General Surgery,Elective,2,General,ANA-03,88,None,Ward,65+
+A0150,2026-06-02,General Surgery,Elective,2,General,ANA-03,74,None,Ward,65+
+A0151,2026-06-02,Obstetrics (Caesarean),Elective,3,Epidural,ANA-06,53,None,Ward,18-39
+A0152,2026-06-02,Orthopaedics,Emergency,4,General,ANA-03,145,None,Ward,40-64
+A0153,2026-06-03,General Surgery,Elective,3,General,ANA-07,79,None,Ward,18-39
+A0154,2026-06-04,General Surgery,Elective,2,General,ANA-05,106,None,Ward,65+
+A0155,2026-06-04,Plastic Surgery,Elective,3,General,ANA-03,126,None,Ward,65+
+A0156,2026-06-04,General Surgery,Urgent,3,General,ANA-06,88,None,HDU,65+
+A0157,2026-06-05,Gynaecology,Elective,2,Local,ANA-04,64,None,Ward,18-39
+A0158,2026-06-05,Orthopaedics,Elective,3,Sedation,ANA-08,124,None,Ward,40-64
+A0159,2026-06-05,Ophthalmology,Elective,2,Local,ANA-01,41,None,Day case home,65+
+A0160,2026-06-06,General Surgery,Urgent,2,Regional block,ANA-04,87,None,Ward,40-64
+A0161,2026-06-06,Plastic Surgery,Emergency,1,General,ANA-03,183,Nausea or vomiting,Ward,18-39
+A0162,2026-06-08,ENT,Elective,2,Sedation,ANA-07,45,None,Day case home,65+
+A0163,2026-06-08,Urology,Emergency,1,Sedation,ANA-04,108,None,Ward,0-17
+A0164,2026-06-08,General Surgery,Emergency,2,General,ANA-01,75,None,Ward,65+
+A0165,2026-06-09,ENT,Elective,2,General,ANA-06,78,None,Day case home,18-39
+A0166,2026-06-09,Urology,Urgent,1,General,ANA-01,69,None,Ward,40-64
+A0167,2026-06-10,General Surgery,Elective,2,Sedation,ANA-08,42,None,Ward,40-64
+A0168,2026-06-10,Obstetrics (Caesarean),Elective,2,General,ANA-06,49,None,Ward,18-39
+A0169,2026-06-10,Gynaecology,Elective,3,General,ANA-08,98,Delayed recovery,Ward,40-64
+A0170,2026-06-11,Urology,Emergency,2,Sedation,ANA-04,94,Nausea or vomiting,Ward,40-64
+A0171,2026-06-12,Urology,Elective,1,Spinal,ANA-08,63,None,Day case home,0-17
+A0172,2026-06-12,Plastic Surgery,Urgent,2,General,ANA-06,100,None,Ward,18-39
+A0173,2026-06-12,Orthopaedics,Elective,3,Sedation,ANA-05,152,None,Ward,40-64
+A0174,2026-06-13,Orthopaedics,Urgent,3,Sedation,ANA-05,116,None,Ward,65+
+A0175,2026-06-13,Plastic Surgery,Emergency,4,General,ANA-02,138,None,ICU,65+
+A0176,2026-06-13,Ophthalmology,Urgent,3,Local,ANA-07,53,None,Ward,65+
+A0177,2026-06-14,ENT,Urgent,1,General,ANA-06,45,None,Ward,0-17
+A0178,2026-06-15,General Surgery,Elective,1,General,ANA-05,113,None,Ward,18-39
+A0179,2026-06-15,ENT,Elective,1,General,ANA-01,60,None,Ward,0-17
+A0180,2026-06-15,Orthopaedics,Elective,2,General,ANA-03,121,None,Ward,40-64
+A0181,2026-06-15,General Surgery,Urgent,3,General,ANA-07,124,None,HDU,65+
+A0182,2026-06-15,Obstetrics (Caesarean),Elective,1,Spinal,ANA-05,47,None,Ward,18-39
+A0183,2026-06-15,Urology,Urgent,2,General,ANA-03,101,None,Ward,65+
+A0184,2026-06-16,Plastic Surgery,Urgent,3,General,ANA-08,123,None,Ward,65+
+A0185,2026-06-16,Obstetrics (Caesarean),Urgent,1,Spinal,ANA-08,35,None,Ward,18-39
+A0186,2026-06-17,Orthopaedics,Elective,3,Regional block,ANA-06,133,None,Ward,40-64
+A0187,2026-06-17,Orthopaedics,Urgent,2,Spinal,ANA-08,144,None,Ward,18-39
+A0188,2026-06-18,Obstetrics (Caesarean),Elective,1,Spinal,ANA-05,50,None,Ward,18-39
+A0189,2026-06-18,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-01,51,None,Ward,18-39
+A0190,2026-06-18,General Surgery,Elective,1,Spinal,ANA-04,78,None,Ward,18-39
+A0191,2026-06-18,General Surgery,Urgent,2,General,ANA-03,77,None,Ward,40-64
+A0192,2026-06-18,Urology,Elective,3,Spinal,ANA-08,102,None,Ward,40-64
+A0193,2026-06-19,Obstetrics (Caesarean),Elective,3,General,ANA-05,64,None,Ward,18-39
+A0194,2026-06-19,Urology,Elective,3,General,ANA-02,108,None,Ward,40-64
+A0195,2026-06-19,Orthopaedics,Elective,2,General,ANA-05,95,None,Ward,40-64
+A0196,2026-06-21,Obstetrics (Caesarean),Urgent,2,General,ANA-08,59,None,Ward,40-64
+A0197,2026-06-22,Urology,Elective,3,Spinal,ANA-03,91,None,Ward,65+
+A0198,2026-06-22,Obstetrics (Caesarean),Elective,1,General,ANA-03,67,None,Ward,40-64
+A0199,2026-06-23,Orthopaedics,Urgent,3,Spinal,ANA-02,139,None,Ward,40-64
+A0200,2026-06-23,ENT,Elective,3,General,ANA-07,74,Nausea or vomiting,Ward,40-64
+A0201,2026-06-25,Obstetrics (Caesarean),Emergency,1,General,ANA-01,53,Other,Ward,18-39
+A0202,2026-06-26,Orthopaedics,Elective,2,General,ANA-06,121,None,Ward,40-64
+A0203,2026-06-27,Gynaecology,Urgent,2,Local,ANA-07,65,None,Ward,65+
+A0204,2026-06-28,Obstetrics (Caesarean),Urgent,1,Spinal,ANA-08,42,None,Ward,18-39
+A0205,2026-06-28,Plastic Surgery,Emergency,1,General,ANA-02,81,None,Ward,18-39
+A0206,2026-06-28,Gynaecology,Urgent,2,General,ANA-07,60,None,Ward,65+
+A0207,2026-06-29,Obstetrics (Caesarean),Urgent,1,Epidural,ANA-07,87,Delayed recovery,Ward,18-39
+A0208,2026-06-29,Urology,Elective,4,General,ANA-03,62,None,ICU,65+
+A0209,2026-06-29,Urology,Elective,2,General,ANA-05,72,None,Day case home,40-64
+A0210,2026-06-30,General Surgery,Emergency,3,Regional block,ANA-07,164,None,Ward,65+
+A0211,2026-06-30,Obstetrics (Caesarean),Elective,3,Spinal,ANA-06,65,None,Ward,18-39
+A0212,2026-07-01,ENT,Elective,1,General,ANA-01,59,None,Day case home,0-17
+A0213,2026-07-03,General Surgery,Elective,1,General,ANA-05,97,None,Ward,40-64
+A0214,2026-07-03,Ophthalmology,Elective,3,Local,ANA-02,42,None,Ward,65+
+A0215,2026-07-05,Obstetrics (Caesarean),Urgent,3,Spinal,ANA-08,76,None,Ward,18-39
+A0216,2026-07-06,ENT,Emergency,3,General,ANA-03,58,None,Ward,18-39
+A0217,2026-07-07,Obstetrics (Caesarean),Elective,1,Spinal,ANA-05,59,None,Ward,18-39
+A0218,2026-07-07,General Surgery,Urgent,3,Sedation,ANA-04,74,None,HDU,65+
+A0219,2026-07-07,Urology,Urgent,3,General,ANA-01,82,None,Ward,40-64
+A0220,2026-07-07,Plastic Surgery,Urgent,2,General,ANA-06,88,None,Ward,65+
+A0221,2026-07-08,General Surgery,Elective,3,Regional block,ANA-05,88,None,Ward,65+
+A0222,2026-07-08,Gynaecology,Elective,3,General,ANA-01,66,None,Ward,40-64
+A0223,2026-07-09,Gynaecology,Elective,3,General,ANA-07,98,None,Ward,65+
+A0224,2026-07-09,Gynaecology,Elective,2,General,ANA-02,75,None,Ward,40-64
+A0225,2026-07-09,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-02,72,Hypotension,Ward,18-39
+A0226,2026-07-10,Obstetrics (Caesarean),Emergency,3,General,ANA-01,85,None,HDU,18-39
+A0227,2026-07-10,Obstetrics (Caesarean),Urgent,2,Spinal,ANA-01,54,None,Ward,18-39
+A0228,2026-07-12,Orthopaedics,Emergency,4,Spinal,ANA-01,106,None,ICU,65+
+A0229,2026-07-13,Obstetrics (Caesarean),Urgent,1,General,ANA-01,46,None,Ward,18-39
+A0230,2026-07-13,Urology,Elective,3,Spinal,ANA-04,56,None,Ward,65+
+A0231,2026-07-14,ENT,Emergency,2,General,ANA-06,49,None,Ward,65+
+A0232,2026-07-14,Obstetrics (Caesarean),Urgent,1,General,ANA-04,46,None,Ward,18-39
+A0233,2026-07-15,Obstetrics (Caesarean),Elective,3,Epidural,ANA-04,62,None,Ward,40-64
+A0234,2026-07-15,Obstetrics (Caesarean),Urgent,2,Spinal,ANA-03,48,None,Ward,18-39
+A0235,2026-07-16,Obstetrics (Caesarean),Elective,1,Spinal,ANA-08,45,None,Ward,18-39
+A0236,2026-07-16,Obstetrics (Caesarean),Elective,1,General,ANA-01,61,None,Ward,18-39
+A0237,2026-07-16,Orthopaedics,Elective,3,Regional block,ANA-04,84,None,Ward,65+
+A0238,2026-07-17,Orthopaedics,Elective,1,General,ANA-04,52,None,Ward,0-17
+A0239,2026-07-17,Gynaecology,Elective,2,General,ANA-04,86,None,Ward,40-64
+A0240,2026-07-17,Orthopaedics,Elective,4,Spinal,ANA-04,86,None,ICU,65+
+A0241,2026-07-17,Obstetrics (Caesarean),Elective,2,General,ANA-03,76,None,Ward,18-39
+A0242,2026-07-18,Gynaecology,Emergency,4,General,ANA-07,101,Nausea or vomiting,Ward,18-39
+A0243,2026-07-19,Obstetrics (Caesarean),Emergency,3,Epidural,ANA-03,103,None,Ward,18-39
+A0244,2026-07-19,General Surgery,Urgent,1,General,ANA-02,75,None,Ward,18-39
+A0245,2026-07-20,Urology,Elective,3,Spinal,ANA-02,79,Hypotension,Ward,65+
+A0246,2026-07-20,General Surgery,Elective,2,Spinal,ANA-01,98,None,Ward,40-64
+A0247,2026-07-20,Orthopaedics,Urgent,1,Spinal,ANA-05,159,None,Ward,40-64
+A0248,2026-07-21,ENT,Elective,1,General,ANA-04,65,None,Day case home,0-17
+A0249,2026-07-21,Obstetrics (Caesarean),Elective,2,Epidural,ANA-08,36,None,Ward,18-39
+A0250,2026-07-21,Gynaecology,Urgent,1,General,ANA-08,90,None,Ward,18-39
+A0251,2026-07-21,Plastic Surgery,Elective,3,General,ANA-04,145,None,Ward,18-39
+A0252,2026-07-21,General Surgery,Elective,2,Sedation,ANA-07,96,None,Ward,18-39
+A0253,2026-07-21,General Surgery,Elective,3,Spinal,ANA-02,83,None,Ward,65+
+A0254,2026-07-22,Urology,Elective,4,General,ANA-01,96,None,Ward,65+
+A0255,2026-07-23,Plastic Surgery,Elective,1,General,ANA-01,100,Delayed recovery,Ward,18-39
+A0256,2026-07-23,General Surgery,Elective,3,General,ANA-01,141,None,Ward,18-39
+A0257,2026-07-23,Plastic Surgery,Urgent,1,General,ANA-02,135,None,Ward,40-64
+A0258,2026-07-23,Urology,Elective,3,Spinal,ANA-05,92,None,Ward,40-64
+A0259,2026-07-23,ENT,Elective,2,General,ANA-01,59,None,Day case home,0-17
+A0260,2026-07-24,Orthopaedics,Emergency,3,Spinal,ANA-01,120,None,Ward,65+
+A0261,2026-07-24,Orthopaedics,Elective,2,Spinal,ANA-05,77,None,Ward,40-64
+A0262,2026-07-24,Obstetrics (Caesarean),Emergency,1,General,ANA-02,92,None,Ward,18-39
+A0263,2026-07-24,Gynaecology,Urgent,1,General,ANA-03,71,None,Ward,18-39
+A0264,2026-07-26,Ophthalmology,Urgent,2,Sedation,ANA-06,33,None,Ward,65+
+A0265,2026-07-27,Orthopaedics,Elective,2,Spinal,ANA-04,73,None,Ward,65+
+A0266,2026-07-27,Urology,Elective,3,General,ANA-03,80,None,Ward,65+
+A0267,2026-07-27,Gynaecology,Elective,1,General,ANA-08,69,None,Ward,18-39
+A0268,2026-07-27,General Surgery,Elective,2,Local,ANA-02,110,None,Ward,65+
+A0269,2026-07-27,Plastic Surgery,Elective,1,General,ANA-04,150,None,Ward,18-39
+A0270,2026-07-27,Obstetrics (Caesarean),Emergency,1,General,ANA-01,100,None,Ward,18-39
+A0271,2026-07-27,Gynaecology,Elective,1,Regional block,ANA-06,102,None,Ward,18-39
+A0272,2026-07-28,Obstetrics (Caesarean),Elective,1,Spinal,ANA-03,42,None,Ward,18-39
+A0273,2026-07-28,Orthopaedics,Urgent,2,General,ANA-01,126,None,Ward,65+
+A0274,2026-07-28,ENT,Elective,2,General,ANA-05,76,None,Day case home,18-39
+A0275,2026-07-29,General Surgery,Elective,1,Regional block,ANA-08,68,None,Ward,0-17
+A0276,2026-07-29,Ophthalmology,Urgent,3,Sedation,ANA-08,42,None,Ward,40-64
+A0277,2026-07-29,Orthopaedics,Elective,1,Sedation,ANA-05,146,None,Ward,18-39
+A0278,2026-07-29,Orthopaedics,Elective,1,Regional block,ANA-06,156,None,Ward,0-17
+A0279,2026-07-30,General Surgery,Elective,3,Local,ANA-08,130,None,Ward,65+
+A0280,2026-07-30,Urology,Elective,5,Spinal,ANA-05,57,None,Ward,40-64
+A0281,2026-07-30,Obstetrics (Caesarean),Elective,2,General,ANA-08,48,None,Ward,18-39
+A0282,2026-07-30,General Surgery,Elective,1,General,ANA-08,40,None,Ward,0-17
+A0283,2026-07-30,Orthopaedics,Elective,2,Regional block,ANA-01,103,None,Ward,18-39
+A0284,2026-07-31,ENT,Elective,2,General,ANA-03,84,None,Day case home,40-64
+A0285,2026-08-01,Obstetrics (Caesarean),Urgent,2,Spinal,ANA-04,41,None,Ward,18-39
+A0286,2026-08-01,General Surgery,Urgent,1,Sedation,ANA-05,154,None,Ward,18-39
+A0287,2026-08-02,Orthopaedics,Urgent,3,Spinal,ANA-06,151,None,HDU,40-64
+A0288,2026-08-03,Gynaecology,Elective,1,General,ANA-06,51,None,Ward,18-39
+A0289,2026-08-04,General Surgery,Elective,1,General,ANA-03,91,None,Ward,18-39
+A0290,2026-08-04,Orthopaedics,Elective,1,Regional block,ANA-03,141,None,Ward,65+
+A0291,2026-08-04,Urology,Elective,3,General,ANA-06,101,None,Ward,65+
+A0292,2026-08-04,Orthopaedics,Elective,2,Spinal,ANA-07,61,None,Ward,40-64
+A0293,2026-08-04,General Surgery,Elective,3,Regional block,ANA-07,112,Nausea or vomiting,Ward,65+
+A0294,2026-08-04,Ophthalmology,Elective,2,General,ANA-01,37,None,Day case home,65+
+A0295,2026-08-04,Obstetrics (Caesarean),Urgent,2,Epidural,ANA-04,65,None,Ward,40-64
+A0296,2026-08-05,Gynaecology,Urgent,2,Regional block,ANA-03,108,None,Ward,40-64
+A0297,2026-08-05,General Surgery,Emergency,1,General,ANA-05,83,None,Ward,18-39
+A0298,2026-08-05,Orthopaedics,Elective,2,General,ANA-08,119,None,Ward,65+
+A0299,2026-08-06,Orthopaedics,Urgent,3,General,ANA-07,54,Nausea or vomiting,Ward,40-64
+A0300,2026-08-07,Orthopaedics,Elective,2,General,ANA-04,122,None,Ward,40-64
+A0301,2026-08-07,General Surgery,Elective,1,Local,ANA-02,89,None,Ward,40-64
+A0302,2026-08-08,Orthopaedics,Emergency,3,General,ANA-04,143,Delayed recovery,HDU,65+
+A0303,2026-08-08,General Surgery,Urgent,2,General,ANA-08,112,None,Ward,40-64
+A0304,2026-08-08,Obstetrics (Caesarean),Urgent,3,General,ANA-01,66,None,HDU,40-64
+A0305,2026-08-10,Ophthalmology,Elective,3,Local,ANA-02,49,None,Ward,40-64
+A0306,2026-08-10,ENT,Urgent,2,Local,ANA-05,70,None,Ward,40-64
+A0307,2026-08-10,General Surgery,Elective,2,General,ANA-07,69,None,Ward,18-39
+A0308,2026-08-11,General Surgery,Elective,2,General,ANA-06,99,None,Ward,18-39
+A0309,2026-08-11,Plastic Surgery,Urgent,3,General,ANA-08,90,None,HDU,18-39
+A0310,2026-08-11,General Surgery,Emergency,2,Regional block,ANA-05,84,None,Ward,40-64
+A0311,2026-08-11,General Surgery,Urgent,1,General,ANA-08,82,None,Ward,40-64
+A0312,2026-08-11,ENT,Elective,1,General,ANA-05,71,None,Ward,18-39
+A0313,2026-08-11,Orthopaedics,Elective,3,Spinal,ANA-06,107,None,Ward,65+
+A0314,2026-08-12,Obstetrics (Caesarean),Urgent,1,Spinal,ANA-03,72,None,Ward,18-39
+A0315,2026-08-12,Gynaecology,Emergency,4,General,ANA-01,107,None,ICU,40-64
+A0316,2026-08-12,Obstetrics (Caesarean),Urgent,3,Spinal,ANA-03,79,None,Ward,18-39
+A0317,2026-08-14,General Surgery,Elective,1,General,ANA-08,101,Nausea or vomiting,Ward,18-39
+A0318,2026-08-14,Obstetrics (Caesarean),Emergency,5,General,ANA-04,100,None,ICU,18-39
+A0319,2026-08-14,Urology,Urgent,2,Spinal,ANA-06,59,None,Ward,18-39
+A0320,2026-08-14,General Surgery,Elective,2,Spinal,ANA-06,65,Nausea or vomiting,Ward,65+
+A0321,2026-08-14,Obstetrics (Caesarean),Urgent,1,Spinal,ANA-06,59,None,Ward,18-39
+A0322,2026-08-15,Plastic Surgery,Urgent,3,General,ANA-08,158,None,HDU,40-64
+A0323,2026-08-18,Urology,Urgent,1,Sedation,ANA-06,42,None,Ward,40-64
+A0324,2026-08-19,Obstetrics (Caesarean),Urgent,2,Spinal,ANA-03,68,None,Ward,18-39
+A0325,2026-08-19,Obstetrics (Caesarean),Elective,1,Epidural,ANA-07,43,None,Ward,18-39
+A0326,2026-08-20,Urology,Urgent,3,General,ANA-07,96,None,Ward,40-64
+A0327,2026-08-21,Plastic Surgery,Elective,2,Local,ANA-08,161,None,Ward,65+
+A0328,2026-08-21,Plastic Surgery,Elective,1,General,ANA-05,90,None,Ward,18-39
+A0329,2026-08-21,Ophthalmology,Elective,1,Sedation,ANA-03,44,None,Day case home,40-64
+A0330,2026-08-21,Ophthalmology,Elective,2,Local,ANA-03,43,None,Day case home,65+
+A0331,2026-08-22,Orthopaedics,Urgent,1,Regional block,ANA-02,98,None,Ward,18-39
+A0332,2026-08-22,Obstetrics (Caesarean),Urgent,2,Spinal,ANA-07,44,None,Ward,18-39
+A0333,2026-08-23,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-06,82,None,Ward,18-39
+A0334,2026-08-24,General Surgery,Elective,1,General,ANA-05,99,None,Ward,40-64
+A0335,2026-08-24,Orthopaedics,Elective,3,Sedation,ANA-03,92,None,Ward,18-39
+A0336,2026-08-25,Urology,Emergency,3,Sedation,ANA-02,79,None,Ward,65+
+A0337,2026-08-25,Orthopaedics,Elective,1,Spinal,ANA-01,128,None,Ward,18-39
+A0338,2026-08-26,Orthopaedics,Elective,1,Spinal,ANA-04,90,None,Ward,18-39
+A0339,2026-08-26,Plastic Surgery,Elective,2,General,ANA-01,135,None,Ward,18-39
+A0340,2026-08-26,Plastic Surgery,Elective,2,Spinal,ANA-02,79,None,Ward,40-64
+A0341,2026-08-27,Gynaecology,Elective,3,General,ANA-07,104,None,Ward,40-64
+A0342,2026-08-29,Orthopaedics,Urgent,3,Spinal,ANA-08,126,None,HDU,65+
+A0343,2026-08-30,General Surgery,Urgent,5,Sedation,ANA-07,97,None,ICU,65+
+A0344,2026-08-30,General Surgery,Emergency,2,General,ANA-07,122,None,Ward,40-64
+A0345,2026-08-31,Plastic Surgery,Elective,4,Sedation,ANA-05,145,None,Ward,65+
+A0346,2026-08-31,General Surgery,Elective,3,Regional block,ANA-05,92,None,Ward,40-64
+A0347,2026-08-31,Orthopaedics,Elective,3,General,ANA-08,82,None,Ward,40-64
+A0348,2026-09-01,General Surgery,Elective,2,General,ANA-03,111,Nausea or vomiting,Ward,18-39
+A0349,2026-09-02,Orthopaedics,Emergency,4,Sedation,ANA-01,129,None,Ward,40-64
+A0350,2026-09-02,Plastic Surgery,Elective,1,General,ANA-06,131,None,Ward,18-39
+A0351,2026-09-02,Urology,Elective,4,Spinal,ANA-01,72,None,ICU,40-64
+A0352,2026-09-03,ENT,Emergency,2,General,ANA-06,66,None,Ward,65+
+A0353,2026-09-03,Gynaecology,Elective,1,Sedation,ANA-02,92,Nausea or vomiting,Ward,18-39
+A0354,2026-09-03,Gynaecology,Elective,2,General,ANA-07,65,None,Ward,40-64
+A0355,2026-09-04,Ophthalmology,Elective,3,Sedation,ANA-03,41,None,Ward,40-64
+A0356,2026-09-04,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-04,43,None,Ward,18-39
+A0357,2026-09-05,ENT,Emergency,1,General,ANA-03,96,None,Ward,0-17
+A0358,2026-09-06,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-08,75,None,Ward,18-39
+A0359,2026-09-06,Plastic Surgery,Emergency,3,Local,ANA-01,173,None,Ward,40-64
+A0360,2026-09-08,Gynaecology,Elective,2,General,ANA-07,79,None,Ward,18-39
+A0361,2026-09-08,Gynaecology,Urgent,1,General,ANA-08,81,None,Ward,18-39
+A0362,2026-09-09,Gynaecology,Elective,1,General,ANA-02,68,None,Ward,18-39
+A0363,2026-09-09,General Surgery,Elective,1,General,ANA-03,85,None,Ward,40-64
+A0364,2026-09-09,General Surgery,Elective,2,General,ANA-04,131,Delayed recovery,Ward,40-64
+A0365,2026-09-10,Ophthalmology,Elective,4,Sedation,ANA-08,57,Hypotension,ICU,65+
+A0366,2026-09-10,Urology,Elective,3,Spinal,ANA-03,74,None,Ward,40-64
+A0367,2026-09-10,General Surgery,Elective,3,General,ANA-06,70,None,Ward,40-64
+A0368,2026-09-10,Gynaecology,Urgent,1,General,ANA-03,69,None,Ward,18-39
+A0369,2026-09-10,General Surgery,Emergency,4,Sedation,ANA-03,116,None,ICU,65+
+A0370,2026-09-11,Urology,Emergency,3,Spinal,ANA-05,98,Delayed recovery,Ward,65+
+A0371,2026-09-11,Ophthalmology,Elective,2,Sedation,ANA-07,24,None,Ward,40-64
+A0372,2026-09-11,Urology,Elective,1,General,ANA-06,85,None,Ward,40-64
+A0373,2026-09-13,Ophthalmology,Urgent,4,Local,ANA-05,54,None,Ward,40-64
+A0374,2026-09-14,Obstetrics (Caesarean),Elective,3,Epidural,ANA-06,83,Nausea or vomiting,Ward,18-39
+A0375,2026-09-14,Orthopaedics,Elective,1,Regional block,ANA-07,113,None,Ward,40-64
+A0376,2026-09-14,General Surgery,Urgent,2,General,ANA-04,82,None,Ward,65+
+A0377,2026-09-14,Orthopaedics,Emergency,1,Spinal,ANA-03,161,None,Ward,18-39
+A0378,2026-09-15,Urology,Elective,2,General,ANA-02,42,None,Day case home,65+
+A0379,2026-09-15,Gynaecology,Elective,2,Regional block,ANA-07,82,None,Ward,18-39
+A0380,2026-09-15,Obstetrics (Caesarean),Elective,2,Spinal,ANA-04,31,None,Ward,18-39
+A0381,2026-09-17,Obstetrics (Caesarean),Elective,1,Spinal,ANA-03,78,None,Ward,18-39
+A0382,2026-09-17,ENT,Elective,2,General,ANA-04,92,None,Day case home,40-64
+A0383,2026-09-17,Obstetrics (Caesarean),Emergency,3,General,ANA-03,83,None,Ward,18-39
+A0384,2026-09-17,General Surgery,Urgent,1,General,ANA-03,88,None,Ward,18-39
+A0385,2026-09-17,Orthopaedics,Urgent,4,Spinal,ANA-07,98,None,ICU,40-64
+A0386,2026-09-18,Ophthalmology,Elective,4,General,ANA-08,48,None,ICU,65+
+A0387,2026-09-18,Obstetrics (Caesarean),Urgent,1,Epidural,ANA-06,50,None,Ward,18-39
+A0388,2026-09-18,Gynaecology,Elective,1,Sedation,ANA-02,28,None,Ward,18-39
+A0389,2026-09-18,General Surgery,Elective,2,General,ANA-04,119,None,Ward,18-39
+A0390,2026-09-18,Obstetrics (Caesarean),Emergency,2,Spinal,ANA-02,51,Hypotension,Ward,18-39
+A0391,2026-09-18,Ophthalmology,Elective,2,Local,ANA-01,34,None,Ward,18-39
+A0392,2026-09-19,General Surgery,Emergency,4,General,ANA-04,145,None,ICU,65+
+A0393,2026-09-20,General Surgery,Emergency,4,Spinal,ANA-05,92,None,Ward,18-39
+A0394,2026-09-21,General Surgery,Urgent,1,General,ANA-05,93,None,Ward,18-39
+A0395,2026-09-21,General Surgery,Elective,2,General,ANA-07,91,None,Ward,65+
+A0396,2026-09-21,Gynaecology,Urgent,2,General,ANA-07,67,None,Ward,18-39
+A0397,2026-09-21,General Surgery,Elective,1,General,ANA-02,50,None,Ward,18-39
+A0398,2026-09-22,Obstetrics (Caesarean),Elective,1,Spinal,ANA-07,26,None,Ward,18-39
+A0399,2026-09-22,General Surgery,Urgent,5,General,ANA-02,125,Hypotension,ICU,40-64
+A0400,2026-09-22,Ophthalmology,Elective,4,Sedation,ANA-05,35,None,Ward,65+
+A0401,2026-09-24,Obstetrics (Caesarean),Elective,2,Spinal,ANA-07,68,None,Ward,18-39
+A0402,2026-09-24,General Surgery,Urgent,1,Sedation,ANA-04,99,None,Ward,18-39
+A0403,2026-09-24,Orthopaedics,Elective,2,Spinal,ANA-01,87,None,Ward,40-64
+A0404,2026-09-24,General Surgery,Elective,2,Local,ANA-08,99,None,Ward,40-64
+A0405,2026-09-24,Orthopaedics,Emergency,2,General,ANA-06,119,None,Ward,0-17
+A0406,2026-09-25,General Surgery,Urgent,1,General,ANA-04,75,None,Ward,40-64
+A0407,2026-09-25,Orthopaedics,Elective,3,General,ANA-07,145,None,Ward,40-64
+A0408,2026-09-25,Plastic Surgery,Elective,2,General,ANA-03,97,None,Ward,40-64
+A0409,2026-09-25,Orthopaedics,Elective,3,General,ANA-08,90,None,Ward,40-64
+A0410,2026-09-25,Ophthalmology,Elective,3,General,ANA-08,41,None,Ward,65+
+A0411,2026-09-28,Urology,Urgent,1,General,ANA-05,101,None,Ward,40-64
+A0412,2026-09-28,Obstetrics (Caesarean),Elective,2,General,ANA-07,55,None,Ward,18-39
+A0413,2026-09-28,Orthopaedics,Elective,3,Spinal,ANA-04,56,None,Ward,18-39
+A0414,2026-09-28,General Surgery,Emergency,3,Local,ANA-07,171,None,Ward,18-39
+A0415,2026-09-28,Orthopaedics,Elective,2,Spinal,ANA-02,61,None,Ward,40-64
+A0416,2026-09-29,ENT,Emergency,1,General,ANA-06,79,None,Ward,0-17
+A0417,2026-09-29,General Surgery,Emergency,1,Sedation,ANA-06,121,None,Ward,18-39
+A0418,2026-09-29,Urology,Elective,4,Spinal,ANA-05,64,None,ICU,65+
+A0419,2026-09-29,Plastic Surgery,Elective,2,General,ANA-07,121,None,Ward,40-64
+A0420,2026-09-30,Orthopaedics,Urgent,2,Spinal,ANA-07,129,None,Ward,40-64
